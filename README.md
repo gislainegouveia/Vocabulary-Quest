@@ -43,4 +43,4 @@ A language learning application built with Python, Tkinter, Gemini API, and SQLi
 
 ## Demo Video
 
-Video link: [Add your demo video link here]
+Video link: https://youtu.be/WN7ZyMKIK6Y
